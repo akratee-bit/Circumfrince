@@ -1,0 +1,4 @@
+r = int(input("Enter the raidus"))
+def cir(r):
+    print(2*3.144*r)
+    cir(a)
